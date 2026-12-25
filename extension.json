@@ -1,0 +1,22 @@
+{
+  "id": "hooks",
+  "name": "Hooks",
+  "version": "1.0.0",
+  "author": "Zrzur",
+  "license": "PolyForm-Perimeter-1.0.0",
+  "icon": "art/icon.png",
+  "description": "Signed messages to an address of your own for everything that happens on the panel, and an honest address that says whether everything is well.",
+  "provider": "Hooks\\HooksProvider",
+  "autoload": { "Hooks\\": "php/" },
+  "requires": { "panel": "^2.0", "php": "^8.4", "sdk": "^2.0" },
+  "ui": {
+    "entry": "dist/client.js",
+    "mode": "native",
+    "prefix": "hookx",
+    "screens": [
+      { "id": "main", "area": "server", "path": "hooks", "permission": ["ext.hooks.manage"], "when": { "runtime": true }, "nav": { "label": "Hooks", "icon": "webhook", "group": "Plans and alerts", "order": 45 } },
+      { "id": "owner", "area": "admin", "path": "hooks", "nav": { "label": "Hooks", "icon": "webhook", "order": 62 } }
+    ]
+  },
+  "keywords": ["webhooks", "signed messages", "events", "health check", "uptime"]
+}

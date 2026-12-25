@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'rights' => 'Ce que les personnes peuvent faire des messages signés du serveur aux programmes.',
+    'right_manage' => 'Ajouter, modifier et supprimer des adresses, voir leur historique et envoyer des essais. Il faut aussi le droit de lire l’activité.',
+    'people' => 'Les propriétaires de serveurs peuvent aussi avoir des adresses',
+    'people_help' => 'Seulement pour ce qui concerne leur serveur. Le panel appelle alors des adresses choisies par d’autres ; les réseaux privés restent fermés.',
+    'own' => 'Adresses par serveur',
+    'own_help' => 'Les adresses existantes restent.',
+    'most' => 'Messages par minute vers une adresse, au plus',
+    'most_help' => 'Le surplus attend. Quand 1000 attendent, les nouveaux événements sont comptés et omis.',
+    'hours' => 'Abandonner un message après, en heures',
+    'hours_help' => 'Jusque-là elle est réessayée avec des pauses croissantes.',
+    'dead' => 'Désactiver une adresse après des jours sans réponse',
+    'dead_help' => 'La dernière personne à l’avoir enregistrée est prévenue.',
+    'days' => 'Garder l’historique, en jours',
+    'days_help' => 'Les messages plus anciens sont supprimés chaque heure.',
+    'http' => 'Autoriser les adresses sans chiffrement (http)',
+    'http_help' => 'Tout le monde sur le trajet peut lire ces messages. La signature montre toujours si l’un a été modifié.',
+    'ports' => 'Autres ports que 443',
+    'ports_help' => 'Avec chaque port ajouté, on peut découvrir si quelque chose y répond.',
+    'inside' => 'Adresses privées que les administrateurs peuvent utiliser',
+    'inside_help' => 'Un nom ou une adresse IP, avec un port si vous voulez : tools.lan ou 10.0.0.5:8443. Les propriétaires de serveurs ne peuvent jamais les utiliser.',
+    'nodes' => 'Un nœud muet compte comme une panne',
+    'nodes_help' => 'Pour l’adresse "Est-ce que tout va bien". Sinon les nœuds sont seulement listés.',
+    'disk' => 'Pourcentage du disque qui doit rester libre',
+    'disk_help' => 'Pour la même adresse : le disque où se trouve le panel.',
+];

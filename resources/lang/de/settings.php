@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'rights' => 'Was Leute mit signierten Nachrichten des Servers an Programme tun dürfen.',
+    'right_manage' => 'Adressen hinzufügen, ändern und löschen, ihren Verlauf sehen und Proben senden. Das Recht, die Aktivität zu lesen, ist auch nötig.',
+    'people' => 'Auch Besitzer von Servern dürfen Adressen haben',
+    'people_help' => 'Nur für das, was mit ihrem eigenen Server passiert. Das Panel ruft dann Adressen auf, die andere gewählt haben; private Netze bleiben zu.',
+    'own' => 'Adressen pro Server',
+    'own_help' => 'Vorhandene Adressen bleiben.',
+    'most' => 'Höchstens so viele Nachrichten an eine Adresse pro Minute',
+    'most_help' => 'Mehr wartet. Warten 1000, werden neue Ereignisse nur gezählt und ausgelassen.',
+    'hours' => 'Eine Nachricht aufgeben nach Stunden',
+    'hours_help' => 'Bis dahin wird es mit wachsenden Pausen wieder versucht.',
+    'dead' => 'Eine Adresse abschalten nach Tagen ohne Antwort',
+    'dead_help' => 'Wer sie zuletzt gespeichert hat, bekommt Bescheid.',
+    'days' => 'Verlauf behalten, in Tagen',
+    'days_help' => 'Ältere Nachrichten werden stündlich gelöscht.',
+    'http' => 'Adressen ohne Verschlüsselung erlauben (http)',
+    'http_help' => 'Jeder auf dem Weg kann diese Nachrichten lesen. Ob eine verändert wurde, zeigt die Signatur weiterhin.',
+    'ports' => 'Weitere Ports neben 443',
+    'ports_help' => 'Mit jedem Port, den du hinzufügst, können Leute herausfinden, ob dort etwas antwortet.',
+    'inside' => 'Private Adressen, die Administratoren nutzen dürfen',
+    'inside_help' => 'Ein Name oder eine IP-Adresse, wenn du willst mit Port: tools.lan oder 10.0.0.5:8443. Besitzer von Servern können sie nie benutzen.',
+    'nodes' => 'Eine stumme Node zählt als Störung',
+    'nodes_help' => 'Für die Adresse "Ist alles in Ordnung". Ohne das werden Nodes nur aufgelistet.',
+    'disk' => 'So viel Prozent der Festplatte müssen frei sein',
+    'disk_help' => 'Für dieselbe Adresse: die Festplatte, auf der das Panel liegt.',
+];

@@ -1,0 +1,2526 @@
+{
+    "admin:api-key.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        }
+    },
+    "admin:api-key.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        }
+    },
+    "admin:api-key.update": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        }
+    },
+    "admin:database-host.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "database_host",
+                "id": 7
+            }
+        }
+    },
+    "admin:database-host.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "changed",
+            "subject": {
+                "type": "database_host",
+                "id": 7
+            }
+        }
+    },
+    "admin:database-host.update": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "changed",
+            "subject": {
+                "type": "database_host",
+                "id": 7
+            }
+        }
+    },
+    "admin:egg-variable.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "One",
+            "subject": {
+                "type": "egg",
+                "id": 28
+            }
+        }
+    },
+    "admin:egg-variable.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "First",
+            "subject": {
+                "type": "egg",
+                "id": 28
+            }
+        }
+    },
+    "admin:egg-variable.reorder": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "subject": {
+                "type": "egg",
+                "id": 28
+            }
+        }
+    },
+    "admin:egg-variable.update": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "First",
+            "subject": {
+                "type": "egg",
+                "id": 28
+            }
+        }
+    },
+    "admin:egg.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "egg",
+                "id": 28
+            }
+        }
+    },
+    "admin:egg.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "egg",
+                "id": 28
+            }
+        }
+    },
+    "admin:egg.import": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "egg",
+                "id": 29
+            }
+        }
+    },
+    "admin:egg.scripts": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "egg",
+                "id": 28
+            }
+        }
+    },
+    "admin:egg.tags": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "tags": [
+                "example"
+            ],
+            "subject": {
+                "type": "egg",
+                "id": 28
+            }
+        }
+    },
+    "admin:egg.update": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "egg",
+                "id": 28
+            }
+        }
+    },
+    "admin:egg.update-import": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "egg",
+                "id": 29
+            }
+        }
+    },
+    "admin:location.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "short": "example",
+            "subject": {
+                "type": "location",
+                "id": 11
+            }
+        }
+    },
+    "admin:location.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "short": "example",
+            "subject": {
+                "type": "location",
+                "id": 11
+            }
+        }
+    },
+    "admin:location.update": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "short": "example",
+            "subject": {
+                "type": "location",
+                "id": 11
+            }
+        }
+    },
+    "admin:mount.attach-egg": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "eggs": [
+                15,
+                28
+            ],
+            "subject": {
+                "type": "mount",
+                "id": 7
+            }
+        }
+    },
+    "admin:mount.attach-node": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "nodes": [
+                1,
+                8
+            ],
+            "subject": {
+                "type": "mount",
+                "id": 7
+            }
+        }
+    },
+    "admin:mount.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "mount",
+                "id": 7
+            }
+        }
+    },
+    "admin:mount.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "mount",
+                "id": 7
+            }
+        }
+    },
+    "admin:mount.detach-egg": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "egg": 28,
+            "subject": {
+                "type": "mount",
+                "id": 7
+            }
+        }
+    },
+    "admin:mount.detach-node": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "node": 8,
+            "subject": {
+                "type": "mount",
+                "id": 7
+            }
+        }
+    },
+    "admin:mount.update": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "mount",
+                "id": 7
+            }
+        }
+    },
+    "admin:node-allocation.alias": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "alias": "play.example.test",
+            "subject": {
+                "type": "allocation",
+                "id": 57
+            }
+        }
+    },
+    "admin:node-allocation.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "ports": [
+                "25565-25569"
+            ],
+            "subject": {
+                "type": "node",
+                "id": 8
+            }
+        }
+    },
+    "admin:node-allocation.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "port": 25569,
+            "subject": {
+                "type": "allocation",
+                "id": 61
+            }
+        }
+    },
+    "admin:node-allocation.delete-block": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "subject": {
+                "type": "node",
+                "id": 8
+            }
+        }
+    },
+    "admin:node.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "node",
+                "id": 8
+            }
+        }
+    },
+    "admin:node.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "node",
+                "id": 8
+            }
+        }
+    },
+    "admin:node.deploy-token": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "node",
+                "id": 8
+            }
+        }
+    },
+    "admin:node.deployment-tags": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "tags": [
+                "example"
+            ],
+            "subject": {
+                "type": "node",
+                "id": 8
+            }
+        }
+    },
+    "admin:node.tags": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "tags": [
+                "example"
+            ],
+            "subject": {
+                "type": "node",
+                "id": 8
+            }
+        }
+    },
+    "admin:node.update": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "Node 1",
+            "subject": {
+                "type": "node",
+                "id": 1
+            }
+        }
+    },
+    "admin:server-backup.toggle-lock": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Before the update",
+            "locked": true,
+            "subject": {
+                "type": "backup",
+                "id": 13
+            }
+        }
+    },
+    "admin:server-database.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "s14_stats",
+            "subject": {
+                "type": "database",
+                "id": 14
+            }
+        }
+    },
+    "admin:server-database.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "s14_stats",
+            "subject": {
+                "type": "database",
+                "id": 14
+            }
+        }
+    },
+    "admin:server-database.rotate-password": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "s14_stats",
+            "subject": {
+                "type": "database",
+                "id": 14
+            }
+        }
+    },
+    "admin:server.build": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "name": "World"
+        }
+    },
+    "admin:server.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Survival"
+        },
+        "about": {
+            "name": "Survival"
+        }
+    },
+    "admin:server.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "name": "Realm"
+        }
+    },
+    "admin:server.details": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "name": "World"
+        }
+    },
+    "admin:server.mount": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "mount",
+                "id": 7
+            }
+        }
+    },
+    "admin:server.rebuild": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "World"
+        }
+    },
+    "admin:server.reinstall": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Realm"
+        }
+    },
+    "admin:server.startup": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "name": "World"
+        }
+    },
+    "admin:server.suspend": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "name": "World"
+        }
+    },
+    "admin:server.toggle-install": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "name": "World",
+            "status": "installing"
+        }
+    },
+    "admin:server.transfer": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Realm",
+            "node_id": 8
+        }
+    },
+    "admin:server.unmount": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "name": "example",
+            "subject": {
+                "type": "mount",
+                "id": 7
+            }
+        }
+    },
+    "admin:server.unsuspend": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "name": "World"
+        }
+    },
+    "admin:tag.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "slug": "example",
+            "subject": {
+                "type": "tag",
+                "id": 12
+            }
+        }
+    },
+    "admin:tag.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "slug": "example",
+            "subject": {
+                "type": "tag",
+                "id": 12
+            }
+        }
+    },
+    "admin:tag.update": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "slug": "example",
+            "subject": {
+                "type": "tag",
+                "id": 12
+            }
+        }
+    },
+    "admin:theme.activate": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "theme": "aurora"
+        }
+    },
+    "admin:theme.image": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "theme": "aurora",
+            "setting": "logo"
+        }
+    },
+    "admin:theme.image-clear": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "theme": "aurora",
+            "setting": "logo"
+        }
+    },
+    "admin:theme.settings": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "theme": "aurora",
+            "settings": [
+                "accent",
+                "radius",
+                "compact"
+            ]
+        }
+    },
+    "admin:user.avatar-changed": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "user": {
+                "id": "a38bae5a-ec17-4a5f-87b4-eeb75d8679ef",
+                "name": "example"
+            }
+        }
+    },
+    "admin:user.avatar-deleted": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "user": {
+                "id": "a38bae5a-ec17-4a5f-87b4-eeb75d8679ef",
+                "name": "example"
+            }
+        }
+    },
+    "admin:user.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "user": {
+                "id": "a38bae5a-ec17-4a5f-87b4-eeb75d8679ef",
+                "name": "example"
+            }
+        }
+    },
+    "admin:user.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "user": {
+                "id": "a38bae5a-ec17-4a5f-87b4-eeb75d8679ef",
+                "name": "example"
+            }
+        }
+    },
+    "admin:user.disable-2fa": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "user": {
+                "id": "a38bae5a-ec17-4a5f-87b4-eeb75d8679ef",
+                "name": "example"
+            }
+        }
+    },
+    "admin:user.update": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "user": {
+                "id": "a38bae5a-ec17-4a5f-87b4-eeb75d8679ef",
+                "name": "example"
+            }
+        }
+    },
+    "auth:checkpoint": {
+        "who": {
+            "type": "nobody"
+        },
+        "about": {
+            "user": {
+                "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+                "name": "sam"
+            }
+        }
+    },
+    "auth:fail": {
+        "who": {
+            "type": "nobody"
+        },
+        "about": {
+            "user": {
+                "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+                "name": "sam"
+            }
+        }
+    },
+    "auth:ip-blocked": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": true
+        }
+    },
+    "auth:password-reset": {
+        "who": {
+            "type": "nobody"
+        },
+        "about": {
+            "user": {
+                "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+                "name": "sam"
+            }
+        }
+    },
+    "auth:recovery-token": {
+        "who": {
+            "type": "nobody"
+        },
+        "about": {
+            "user": {
+                "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+                "name": "sam"
+            }
+        }
+    },
+    "auth:reset-password": {
+        "who": {
+            "type": "nobody"
+        },
+        "about": {
+            "user": {
+                "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+                "name": "sam"
+            }
+        }
+    },
+    "auth:sftp.fail": {
+        "who": {
+            "type": "nobody"
+        },
+        "about": {
+            "method": "password",
+            "user": {
+                "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+                "name": "sam"
+            }
+        }
+    },
+    "auth:success": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        }
+    },
+    "auth:token": {
+        "who": {
+            "type": "nobody"
+        },
+        "about": {
+            "user": {
+                "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+                "name": "sam"
+            }
+        }
+    },
+    "panel:extension.disabled": {
+        "about": {
+            "id": "aurora",
+            "name": "Aurora",
+            "version": "1.0.0"
+        }
+    },
+    "panel:extension.enabled": {
+        "about": {
+            "id": "aurora",
+            "name": "Aurora",
+            "version": "1.0.0"
+        }
+    },
+    "panel:extension.installed": {
+        "about": {
+            "id": "aurora",
+            "name": "Aurora",
+            "version": "1.0.0"
+        }
+    },
+    "panel:extension.removed": {
+        "about": {
+            "id": "aurora"
+        }
+    },
+    "panel:node.created": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "node": {
+                "id": 8,
+                "name": "example"
+            }
+        }
+    },
+    "panel:node.deleted": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "node": {
+                "id": 8,
+                "name": "example"
+            }
+        }
+    },
+    "panel:node.maintenance-off": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "node": {
+                "id": 8,
+                "name": "example"
+            }
+        }
+    },
+    "panel:node.maintenance-on": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "node": {
+                "id": 8,
+                "name": "example"
+            }
+        }
+    },
+    "panel:server.changed": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "fields": [
+                "name"
+            ],
+            "new": {
+                "name": "World"
+            },
+            "old": {
+                "name": "Survival"
+            }
+        }
+    },
+    "panel:server.created": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Survival"
+        }
+    },
+    "panel:server.deleted": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        }
+    },
+    "panel:server.install-failed": {
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "again": true
+        }
+    },
+    "panel:server.installed": {
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Survival"
+        },
+        "about": {
+            "again": false
+        }
+    },
+    "panel:server.move-failed": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "from": "Node 1",
+            "to": "example"
+        }
+    },
+    "panel:server.moved": {
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "from": "Node 1",
+            "to": "example"
+        }
+    },
+    "panel:server.owner-changed": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "old": {
+                "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+                "name": "sam"
+            },
+            "new": {
+                "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+                "name": "alex"
+            }
+        }
+    },
+    "panel:server.suspended": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        }
+    },
+    "panel:server.unsuspended": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        }
+    },
+    "panel:user.deleted": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "user": {
+                "id": "a38bae5a-ec17-4a5f-87b4-eeb75d8679ef",
+                "name": "example"
+            }
+        }
+    },
+    "server:allocation.create": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "port": 62557
+        }
+    },
+    "server:allocation.delete": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "port": 62561
+        }
+    },
+    "server:allocation.notes": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "port": 62561,
+            "old": null,
+            "new": "Map"
+        }
+    },
+    "server:allocation.primary": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "port": 62561
+        }
+    },
+    "server:backup.complete": {
+        "who": {
+            "type": "nobody"
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Before the update"
+        }
+    },
+    "server:backup.delete": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Before the update",
+            "failed": false
+        }
+    },
+    "server:backup.download": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Before the update"
+        }
+    },
+    "server:backup.fail": {
+        "who": {
+            "type": "nobody"
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Too big"
+        }
+    },
+    "server:backup.lock": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Before the update"
+        }
+    },
+    "server:backup.restore": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Before the update",
+            "truncate": false
+        }
+    },
+    "server:backup.restore-complete": {
+        "who": {
+            "type": "nobody"
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Before the update"
+        }
+    },
+    "server:backup.restore-failed": {
+        "who": {
+            "type": "nobody"
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Before the update"
+        }
+    },
+    "server:backup.start": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Before the update",
+            "locked": false
+        }
+    },
+    "server:backup.unlock": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Before the update"
+        }
+    },
+    "server:console.command": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "command": "op"
+        }
+    },
+    "server:database.create": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "s14_shop"
+        }
+    },
+    "server:database.delete": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "s14_shop"
+        }
+    },
+    "server:database.rotate-password": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "s14_shop"
+        }
+    },
+    "server:file.chmod": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "directory": "/world",
+            "files": [
+                {
+                    "file": "plan.txt",
+                    "mode": "644"
+                }
+            ]
+        }
+    },
+    "server:file.compress": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "directory": "/world",
+            "files": [
+                "plan.txt"
+            ]
+        }
+    },
+    "server:file.copy": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "file": "/world/notes.txt"
+        }
+    },
+    "server:file.create-directory": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "world",
+            "directory": "/"
+        }
+    },
+    "server:file.decompress": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "directory": "/world",
+            "files": "archive-2026-12-25T125414Z.tar.gz"
+        }
+    },
+    "server:file.delete": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "directory": "/world",
+            "files": [
+                "archive-2026-12-25T125414Z.tar.gz"
+            ]
+        }
+    },
+    "server:file.download": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "file": "/world/notes.txt"
+        }
+    },
+    "server:file.pull": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "directory": "/world",
+            "host": "files.example.com"
+        }
+    },
+    "server:file.read": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "file": "/world/notes.txt"
+        }
+    },
+    "server:file.rename": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "directory": "/world",
+            "files": [
+                {
+                    "to": "plan.txt",
+                    "from": "notes.txt"
+                }
+            ]
+        }
+    },
+    "server:file.uploaded": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "directory": "/world",
+            "file": "up.txt"
+        }
+    },
+    "server:file.write": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "file": "/world/notes.txt"
+        }
+    },
+    "server:power.kill": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        }
+    },
+    "server:power.restart": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        }
+    },
+    "server:power.start": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        }
+    },
+    "server:power.stop": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        }
+    },
+    "server:reinstall": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        }
+    },
+    "server:schedule.create": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Nightly"
+        }
+    },
+    "server:schedule.delete": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Every night"
+        }
+    },
+    "server:schedule.execute": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Every night"
+        }
+    },
+    "server:schedule.update": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Every night",
+            "active": true
+        }
+    },
+    "server:settings.description": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "old": "",
+            "new": "Changed"
+        }
+    },
+    "server:settings.rename": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "World"
+        },
+        "about": {
+            "old": "Survival",
+            "new": "World"
+        }
+    },
+    "server:sftp.create": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "files": [
+                "/over.txt"
+            ]
+        }
+    },
+    "server:sftp.create-directory": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "files": [
+                "/folder"
+            ]
+        }
+    },
+    "server:sftp.delete": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "files": [
+                "/moved.txt"
+            ]
+        }
+    },
+    "server:sftp.denied": {
+        "who": {
+            "type": "user",
+            "id": "ffb5ebf4-69e7-4cea-af05-f25c1db5ed63",
+            "name": "example",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        }
+    },
+    "server:sftp.rename": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "files": [
+                {
+                    "from": "/over.txt",
+                    "to": "/moved.txt"
+                }
+            ]
+        }
+    },
+    "server:sftp.write": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "files": [
+                "/over.txt"
+            ]
+        }
+    },
+    "server:startup.edit": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "variable": "WORLD_SIZE",
+            "old": null,
+            "new": "4000"
+        }
+    },
+    "server:startup.image": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "old": "ghcr.io/example/game:1",
+            "new": "ghcr.io/example/game:2"
+        }
+    },
+    "server:subuser.create": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "permissions": [
+                "control.console",
+                "websocket.connect"
+            ],
+            "user": {
+                "id": "5d2c0a4e-3f0b-4b57-9a62-1f8f4b7f2f10",
+                "name": "example"
+            }
+        }
+    },
+    "server:subuser.delete": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "user": {
+                "id": "5d2c0a4e-3f0b-4b57-9a62-1f8f4b7f2f10",
+                "name": "example"
+            }
+        }
+    },
+    "server:subuser.update": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "old": [
+                "control.console",
+                "websocket.connect"
+            ],
+            "new": [
+                "control.console",
+                "control.start",
+                "websocket.connect"
+            ],
+            "user": {
+                "id": "5d2c0a4e-3f0b-4b57-9a62-1f8f4b7f2f10",
+                "name": "example"
+            }
+        }
+    },
+    "server:task.create": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Every night",
+            "action": "command",
+            "command": "say"
+        }
+    },
+    "server:task.delete": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Every night"
+        }
+    },
+    "server:task.update": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "server": {
+            "id": "c3a1f0d2",
+            "uuid": "c3a1f0d2-8b1e-4d7f-9e35-6a2b7c4d8e90",
+            "name": "Realm"
+        },
+        "about": {
+            "name": "Every night",
+            "action": "command",
+            "command": "say"
+        }
+    },
+    "user:account.avatar-changed": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        }
+    },
+    "user:account.avatar-deleted": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        }
+    },
+    "user:account.email-changed": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        }
+    },
+    "user:account.password-changed": {
+        "who": {
+            "type": "nobody"
+        },
+        "about": {
+            "user": {
+                "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+                "name": "sam"
+            }
+        }
+    },
+    "user:api-key.create": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        }
+    },
+    "user:api-key.delete": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        }
+    },
+    "user:ssh-key.create": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "about": {
+            "fingerprint": "FpQBqlpyMpRyRoOq+7wlgbkDs99jlPcxEvJKG8NLCnA"
+        }
+    },
+    "user:ssh-key.delete": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        },
+        "about": {
+            "fingerprint": "FpQBqlpyMpRyRoOq+7wlgbkDs99jlPcxEvJKG8NLCnA"
+        }
+    },
+    "user:two-factor.create": {
+        "who": {
+            "type": "user",
+            "id": "9a8b7c6d-5e4f-4a3b-8c2d-1e0f9a8b7c6d",
+            "name": "sam",
+            "admin": false,
+            "key": false
+        }
+    },
+    "user:two-factor.delete": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        }
+    },
+    "user:user.create": {
+        "who": {
+            "type": "user",
+            "id": "7f3b2c19-4d5e-4f60-8a71-b2c3d4e5f601",
+            "name": "alex",
+            "admin": true,
+            "key": false
+        },
+        "about": {
+            "user": {
+                "id": "a38bae5a-ec17-4a5f-87b4-eeb75d8679ef",
+                "name": "example"
+            }
+        }
+    }
+}

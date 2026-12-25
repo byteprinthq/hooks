@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "kinds": [
+    { "id": "stopped", "group": "servers", "for": ["person"], "on": true, "mail": false }
+  ]
+}

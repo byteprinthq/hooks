@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'rights' => 'Lo que las personas pueden hacer con los mensajes firmados del servidor a programas.',
+    'right_manage' => 'Añadir, cambiar y borrar direcciones, ver su historial y enviar pruebas. También hace falta el permiso de leer la actividad.',
+    'people' => 'Los propietarios de servidores también pueden tener direcciones',
+    'people_help' => 'Solo para lo que ocurre en su servidor. El panel llama entonces a direcciones elegidas por otros; las redes privadas siguen cerradas.',
+    'own' => 'Direcciones por servidor',
+    'own_help' => 'Las direcciones que ya existen se quedan.',
+    'most' => 'Mensajes a una dirección por minuto, como máximo',
+    'most_help' => 'Lo que pase de ahí espera. Cuando esperan 1000, los nuevos eventos se cuentan y se omiten.',
+    'hours' => 'Abandonar un mensaje tras, en horas',
+    'hours_help' => 'Hasta entonces se reintenta con pausas crecientes.',
+    'dead' => 'Desactivar una dirección tras días sin respuesta',
+    'dead_help' => 'Se avisa a quien la guardó por última vez.',
+    'days' => 'Guardar el historial, en días',
+    'days_help' => 'Los mensajes más antiguos se borran cada hora.',
+    'http' => 'Permitir direcciones sin cifrado (http)',
+    'http_help' => 'Cualquiera en el camino puede leer estos mensajes. La firma sigue mostrando si uno fue alterado.',
+    'ports' => 'Otros puertos además del 443',
+    'ports_help' => 'Con cada puerto que añadas, la gente puede averiguar si algo responde allí.',
+    'inside' => 'Direcciones privadas que pueden usar los administradores',
+    'inside_help' => 'Un nombre o una dirección IP, con puerto si quieres: tools.lan o 10.0.0.5:8443. Los propietarios de servidores nunca pueden usarlas.',
+    'nodes' => 'Un nodo mudo cuenta como fallo',
+    'nodes_help' => 'Para la dirección "¿Va todo bien?". Sin esto los nodos solo se listan.',
+    'disk' => 'Porcentaje del disco que debe quedar libre',
+    'disk_help' => 'Para la misma dirección: el disco donde está el panel.',
+];

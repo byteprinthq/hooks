@@ -1,0 +1,28 @@
+<?php
+
+return [
+    'rights' => 'What people may do with signed messages of the server to programs.',
+    'right_manage' => 'Add, change and delete addresses, see their history and send trial messages. It needs the right to read the activity too.',
+    'people' => 'Owners of servers may have addresses too',
+    'people_help' => 'Only for what happens to their own server. The panel then calls addresses other people chose; private networks stay closed.',
+    'own' => 'Addresses per server',
+    'own_help' => 'Addresses that are there already stay.',
+    'most' => 'Messages to one address in a minute, at most',
+    'most_help' => 'More than that waits. When 1000 wait, new events are counted and left out.',
+    'hours' => 'Give a message up after, in hours',
+    'hours_help' => 'Until then it is tried again with growing pauses.',
+    'dead' => 'Switch an address off after days without an answer',
+    'dead_help' => 'The person who saved it last is told.',
+    'days' => 'Keep the history, in days',
+    'days_help' => 'Older messages are deleted every hour.',
+    'http' => 'Allow addresses without encryption (http)',
+    'http_help' => 'Everybody on the way can read these messages. The signature still shows if one was changed.',
+    'ports' => 'More ports than 443',
+    'ports_help' => 'With every port you add, people can find out whether something answers there.',
+    'inside' => 'Private addresses administrators may use',
+    'inside_help' => 'A name or an IP address, with a port if you like: tools.lan or 10.0.0.5:8443. Owners of servers can never use them.',
+    'nodes' => 'A silent node counts as trouble',
+    'nodes_help' => 'For the address "Is everything well". Without it nodes are only listed.',
+    'disk' => 'Percent of the disk that must be free',
+    'disk_help' => 'For the same address: the disk the panel itself is on.',
+];
