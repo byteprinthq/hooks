@@ -67,7 +67,7 @@ final class Body
     /** @return array<string, string> */
     public static function headers(Sender $sender, Post $post, string $body, ?int $time = null): array
     {
-        $headers = ['Content-Type' => 'application/json', 'User-Agent' => 'Byteprint-Hooks/1.0', 'Accept' => 'application/json'];
+        $headers = ['Content-Type' => 'application/json', 'User-Agent' => 'Bloxent-Hooks/1.0', 'Accept' => 'application/json'];
         if ($sender->form === 'zrzur') {
             return $headers;
         }

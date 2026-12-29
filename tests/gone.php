@@ -56,7 +56,8 @@ $tables = array_values(array_filter(Schema::getTableListing(), fn (string $table
 is('no table', [], $tables);
 is('no migration', 0, DB::table('migrations')->where('migration', 'like', '%hookx%')->count());
 is('no setting', 0, DB::table('extension_settings')->where('extension', 'hooks')->count());
-is('no file', [], array_values(array_filter(explode("\n", (string) shell_exec("find /app/storage /app/extensions /app/public -iname '*hook*' 2>/dev/null")), fn (string $one): bool => $one !== '')));
+// Another extension may have a file with this word in its name, such as Apps.
+is('no file', [], array_values(array_filter(explode("\n", (string) shell_exec("find /app/storage /app/public -iname '*hook*' 2>/dev/null; find /app/extensions -maxdepth 1 -iname '*hook*'")), fn (string $one): bool => $one !== '')));
 is('no line in the scheduler', false, str_contains((string) shell_exec('php /app/artisan schedule:list 2>&1'), 'ooks'));
 foreach ($made as $id) {
     is('what people do goes on', 204, $web->ask('DELETE', "/api/admin/locations/$id")[0]);

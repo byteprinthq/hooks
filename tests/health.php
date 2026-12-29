@@ -93,10 +93,12 @@ is('one word for everybody', [200, 'ok'], array_slice(get("$base/health"), 0, 2)
 is('and never kept by anybody between', true, str_contains((string) implode('', get_headers("$base/health")), 'no-store'));
 file_put_contents($file, $new);
 $looks = [];
+$start = microtime(true);
 for ($i = 0; $i < 60; $i++) {
     $looks[] = json_decode(get("$base/health/$new")[1], true)['checked_at'] ?? uniqid();
 }
-is('sixty questions, at most three looks', true, count(array_unique($looks)) <= 3);
+// One look serves everybody for ten seconds. On a slow panel sixty questions take longer than that.
+is('sixty questions, one look every ten seconds', true, count(array_unique($looks)) <= 2 + intdiv((int) (microtime(true) - $start), 10));
 // The clock ran ahead and was set back: what was seen "tomorrow" is not good until tomorrow
 $kept = storage_path('framework/cache/hookx-well.json');
 $look = json_decode((string) file_get_contents($kept), true);

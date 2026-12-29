@@ -2,21 +2,21 @@
 
 Signed messages to an address of your own for everything that happens on your Pterodactyl panel, and an honest address that says whether everything is well.
 
-Made by [Zrzur](https://zrzur.com/), part of [Byteprint](https://github.com/byteprinthq): extensions and a new look for Pterodactyl v2.
+Made by [Zrzur](https://zrzur.com/), part of [Bloxent](https://github.com/bloxent): extensions and a new look for Pterodactyl v2.
 
 ![The addresses of a panel, each with its state](art/page.webp)
 
 You need Pterodactyl v2.
 
-**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/byteprinthq/hooks/releases/latest). In the admin area open **Extensions**, press **Install**,
+**In the panel.** Download the `.pteroext` file of the [newest release](https://github.com/bloxent/hooks/releases/latest). In the admin area open **Extensions**, press **Install**,
 choose the file and tick **Enable after install**. For an update do the same with the newer file; the panel asks before it replaces the old one.
 
-**With one press.** Our free page [Byteprint](https://github.com/byteprinthq/byteprint#install) in the admin area lists all our extensions, installs and updates them, and goes back when
+**With one press.** Our page [Bloxent](https://github.com/bloxent/bloxent#install) in the admin area lists all our extensions, installs and updates them, and goes back when
 you do not like a version. You bring it into the panel once.
 
-**With one line.** [byp](https://github.com/byteprinthq/byteprint) is our free tool for the machine the panel runs on. It installs, updates and takes back:
+**With one line.** [blx](https://github.com/bloxent/bloxent) is our tool for the machine the panel runs on. It installs, updates and takes back:
 
-    byp install https://github.com/byteprinthq/hooks
+    blx install https://github.com/bloxent/hooks
 
 ## What you get
 
@@ -35,7 +35,7 @@ you do not like a version. You bring it into the panel once.
 
 Both send something when something happens, and neither does the work of the other.
 
-- **[Alerts](https://github.com/byteprinthq/alerts) is for people.** It watches the state of a server: it crashed, it is full, its node is silent. It says so in words, by mail or in a chat, and is quiet at night.
+- **[Alerts](https://github.com/bloxent/alerts) is for people.** It watches the state of a server: it crashed, it is full, its node is silent. It says so in words, by mail or in a chat, and is quiet at night.
 - **Hooks is for programs.** It passes on what the panel records: who did what, when, to which server. It does not watch whether a server runs, does not know a crash, and has no event for a node that went silent.
 
 So a message "your server is down" comes from Alerts and never from Hooks. A shop that wants to know that a server was installed asks Hooks and never Alerts. Whether the panel itself
@@ -184,7 +184,7 @@ succeeds; whether a node is full.
 Whatever another extension writes into the activity log of the panel reaches everybody who chose "Every event", and can be chosen by its name. An extension can also offer events with a sentence and an example:
 [docs/for-extensions.md](docs/for-extensions.md).
 
-With [Plans](https://github.com/byteprinthq/plans) you decide for which servers owners have addresses, and how many. Without Plans nothing changes.
+With [Plans](https://github.com/bloxent/plans) you decide for which servers owners have addresses, and how many. Without Plans nothing changes.
 
 ## Settings
 
@@ -231,7 +231,7 @@ from cold, took 630 to 820 ms without Hooks and with it, with 0 to 100 addresses
 
 ## Remove it
 
-    byp remove hooks
+    blx remove hooks
 
 The addresses, the history and the state of the health address are deleted, and nothing is sent any more. Take the health address out of your uptime program: from then on the panel answers there with its own page and 200.
 
@@ -240,13 +240,13 @@ with `hookx_`, and in `migrations` the row that ends in `create_hookx_tables`. S
 
 ## Build it yourself
 
-    byp dev
+    blx dev
 
 Tests need a panel of their own with a real Wings, never one that people use: `bash tests/up.sh <stack>`, `bash tests/run.sh <stack>`, `bash tests/down.sh <stack>`. The receivers are containers in a closed network; nothing goes out.
 
 ## Made by Zrzur
 
-This is part of [Byteprint](https://github.com/byteprinthq), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
+This is part of [Bloxent](https://github.com/bloxent), a volunteer project by [Zrzur](https://zrzur.com), the open-source group chat for friends and communities.
 Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zrzur).
 
 ## Licence
@@ -260,3 +260,5 @@ Questions and wishes: the issues here, or the [Zrzur server](https://zrzur.cc/zr
 - Parts that came from others keep their own licence. They are named in the file.
 
 The source is open to read; it is not "open source" in the sense of the Open Source Initiative, because of the third point.
+
+The line "Bloxent by Zrzur" has to stay visible. Where it is removed or hidden, the extensions of Bloxent stop until it is back. The panel, its servers and its files are not touched, and nothing is sent to us. Other changes to the code are allowed as the license says.

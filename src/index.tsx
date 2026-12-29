@@ -1,6 +1,7 @@
 import './styles.css';
 import { definePterodactylExtension } from '@pterodactyl/sdk';
 import { useOpen, useSaid } from './plans';
+import { named } from './named';
 
 type Of = string | { attributes: { uuid: string } } | undefined;
 const uuidOf = (server: Of) => (typeof server === 'string' ? server : server?.attributes.uuid);
@@ -14,7 +15,7 @@ function useVisible(server: Of): boolean {
 
 export default definePterodactylExtension({
     setup({ screens }) {
-        screens.register('main', () => import('./Page'), { visible: ({ server }) => useVisible(server) });
-        screens.register('owner', () => import('./Owner'));
+        screens.register('main', named(() => import('./Page')), { visible: ({ server }) => useVisible(server) });
+        screens.register('owner', named(() => import('./Owner')));
     },
 });
